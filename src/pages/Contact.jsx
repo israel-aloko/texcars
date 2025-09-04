@@ -12,6 +12,8 @@ import { RiMapPinLine, RiTimeLine } from 'react-icons/ri'
 export default function Contact() {
   const [contactForm] = Form.useForm()
   const [country, setCountry] = useState('Nigeria')
+  const GOOGLE_MAP = import.meta.env.VITE_GOOGLE_MAP
+  const SITEKEY = import.meta.env.VITE_CAPTCHA_SITEKEY
 
   const handleSubmit = (values) => {
     console.log('Form values:', values)
@@ -28,7 +30,7 @@ export default function Contact() {
             <h3 className="text-xl md:text-2xl text-primary font-semibold">Our Office</h3>
             <div className="relative h-40 md:h-60 rounded-md bg-backdrop overflow-hidden">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7879.827261007912!2d7.477310977709958!3d9.071633000000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0a5480a88261%3A0x4d7a24d22cfdabd7!2sNIIT%20Abuja!5e0!3m2!1sen!2sng!4v1756399727628!5m2!1sen!2sng"
+                src={GOOGLE_MAP}
                 width="100%"
                  height="100%"
                 style={{ border: 0 }}
@@ -118,7 +120,7 @@ export default function Contact() {
                <Form.Item name={"message"} label="Write to us" rules={[{ required: true, message: 'Message is required' }]}>
                 <TextArea placeholder='Write your message here...' rows={5} />
                </Form.Item>
-               <div className="g-recaptcha -translate-y-2" data-sitekey="6Lewva0rAAAAAImghzuiwd2_0jJSyJhgCsXmeuZV"></div>
+               <div className="g-recaptcha -translate-y-2" data-sitekey={SITEKEY}></div>
                <button type='submit' className="px-6 py-2 rounded-lg bg-primary text-white font-semibold w-max cursor-pointer flex items-center gap-2">Send Message</button>
             </Form>
           </aside>

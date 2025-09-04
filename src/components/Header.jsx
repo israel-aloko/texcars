@@ -33,7 +33,7 @@ export default function Header() {
                 </div>
                     <h1 className="text lg md:text-xl font-bold text-[#e11836]">TexCars</h1>
                 </Link>
-                <nav className={`flex-1 bg-backdrop md:bg-white w-full absolute md:static top-full ${navOpen ? "left-0" : "left-full"} transition-all duration-300 flex flex-col md:flex-row justify-center md:gap-2`}>
+                <nav className={`flex-1 bg-backdrop md:bg-white w-full absolute md:static top-full ${navOpen ? "left-0" : "left-full"} container mx-auto flex md:flex-row flex-col justify-between items-center gap-4`}>
                     {
                         navLinks.map((link) => (
                             (link.path === "/contact") ?
