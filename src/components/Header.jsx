@@ -13,7 +13,11 @@ export default function Header() {
     
     useEffect(() => {
 
-        window.scrollTo(0, 0)
+        window.scrollTo(0, 0);
+
+        return () => {
+            setNavOpen(false)
+        }
     }, [location.pathname]);
 
     const navLinks = [
