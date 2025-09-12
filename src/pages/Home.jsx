@@ -125,7 +125,7 @@ export default function Home() {
             <p className="text-base md:text-lg opacity-70">We are committed to providing you with the best luxury products and services. Our team is dedicated to ensuring that your experience with us is nothing short of exceptional.</p>
           </aside>
           <aside className="flex-1 relative min-h-48 bg-primary">
-            <img src={ASSETS['aeriel_blue_car']} alt="aeriel_blue_car" className="absolute top-0 left-0 h-full w-full object-cover object-center" />
+            <img src={ASSETS['aerial_blue_car']} alt="aeriel_blue_car" className="absolute top-0 left-0 h-full w-full object-cover object-center" />
           </aside>
         </div>
       </section>
